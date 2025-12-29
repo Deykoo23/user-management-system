@@ -1,0 +1,44 @@
+{
+    "users": [
+        {
+            "id": 1,
+            "login": "denis",
+            "age": 16,
+            "password": "lklk",
+            "role": "admin",
+            "status": "available"
+        },
+        {
+            "id": 2,
+            "login": "david",
+            "age": 18,
+            "password": "lklk",
+            "role": "user",
+            "status": "blocked"
+        },
+        {
+            "id": 3,
+            "login": "samira",
+            "age": 17,
+            "password": "lklk",
+            "role": "user",
+            "status": "available"
+        },
+        {
+            "id": 4,
+            "login": "arru",
+            "age": 16,
+            "password": "lklk",
+            "role": "user",
+            "status": "available"
+        },
+        {
+            "id": 5,
+            "login": "nikita ",
+            "age": 18,
+            "password": "lklk",
+            "role": "user",
+            "status": "available"
+        }
+    ]
+}
